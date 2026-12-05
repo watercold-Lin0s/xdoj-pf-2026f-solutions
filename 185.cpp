@@ -1,6 +1,6 @@
 /*
 Name:迭代法求根(1)
-Auther:Watercold
+Author:Watercold
 Date:2026/10/28
 */
 

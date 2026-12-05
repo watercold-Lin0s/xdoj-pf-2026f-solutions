@@ -1,6 +1,6 @@
 /*
 Name:Hello_World
-Auther:Watercold
+Author:Watercold
 Date:2026/09/15
 */
 

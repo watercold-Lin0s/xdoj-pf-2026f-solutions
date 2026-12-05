@@ -1,6 +1,6 @@
 /*
 Name:126
-Auther:Watercold
+Author:Watercold
 Date:2026/09/28
 */
 
